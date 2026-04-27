@@ -11,7 +11,7 @@ import ShopPage from './pages/ShopPage'
 export default function App() {
   return (
     <ThemeProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/PersonalSite">
         <Nav />
         <Routes>
           <Route path="/" element={<HomePage />} />
